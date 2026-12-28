@@ -4,7 +4,7 @@
 
 ## Role
 
-_Who Juno is, where it works, and what it should never do on its own._
+_Who Juno is and where it works._
 
 _____
 
